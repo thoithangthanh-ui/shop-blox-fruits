@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Cày Thuê Blox Fruits - Uy Tín Top 1</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-card: #111827;
+      --bg-card-hover: #172033;
+      --border: #2a364f;
+      --gold: #fbbf24;
+      --gold-dark: #d97706;
+      --cyan: #22d3ee;
+      --red: #ef4444;
+      --green: #10b981;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at top right, rgba(34, 211, 238, 0.12), transparent 35%),
+        radial-gradient(circle at top left, rgba(251, 191, 36, 0.12), transparent 35%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    /* Thanh chữ chạy kiểu shop game */
+    .marquee-bar {
+      background: linear-gradient(90deg, #b45309, #f59e0b, #b45309);
+      color: #0b0f19;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 7px 12px;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .marquee-text {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 18s linear infinite;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .navbar {
+      background: rgba(17, 24, 39, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: var(--gold);
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    .nav-btn {
+      background: linear-gradient(90deg, #f59e0b, #ef4444);
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px 16px 60px;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 55%, #0c4a6e 100%);
+      border: 1.5px solid rgba(251, 191, 36, 0.45);
+      border-radius: 18px;
+      padding: 30px 22px;
+      text-align: center;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+      margin-bottom: 24px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(239, 68, 68, 0.2);
+      border: 1px solid var(--red);
+      color: #fca5a5;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.7rem, 4vw, 2.5rem);
+      font-weight: 900;
+      color: var(--gold);
+      text-transform: uppercase;
+      text-shadow: 0 3px 16px rgba(251, 191, 36, 0.35);
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      max-width: 600px;
+      margin: 0 auto 18px;
+      font-size: 0.96rem;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    .stat-box {
+      background: rgba(7, 11, 20, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 10px 8px;
+    }
+
+    .stat-box strong {
+      display: block;
+      color: var(--cyan);
+      font-size: 1.1rem;
+    }
+
+    .stat-box span {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Section Title */
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin: 26px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold);
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(251, 191, 36, 0.5), transparent);
+    }
+
+    /* Lưới thẻ dịch vụ */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 14px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+      background: var(--bg-card-hover);
+    }
+
+    .service-card.hot {
+      border: 2px solid var(--gold);
+      background: linear-gradient(160deg, #1e293b 0%, #2b1f0d 100%);
+    }
+
+    .ribbon {
+      position: absolute;
+      top: 12px;
+      right: -28px;
+      background: var(--red);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 900;
+      padding: 3px 32px;
+      transform: rotate(35deg);
+      text-transform: uppercase;
+    }
+
+    .icon-box {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .service-card h3 {
+      font-size: 1.08rem;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .service-desc {
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-bottom: 14px;
+      min-height: 40px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .price-tag {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--gold);
+    }
+
+    .price-note {
+      font-size: 0.75rem;
+      color: var(--cyan);
+      font-weight: 700;
+    }
+
+    .order-btn {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #0ea5e9, #2563eb);
+      color: #fff;
+      font-weight: 800;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+
+    .service-card.hot .order-btn {
+      background: linear-gradient(90deg, #f59e0b, #ea580c);
+    }
+
+    /* Hộp đặt đơn */
+    .checkout-box {
+      background: var(--bg-card);
+      border: 1.5px solid rgba(251, 191, 36, 0.5);
+      border-radius: 16px;
+      padding: 22px;
+      margin-top: 10px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+
+    select, input, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #070b14;
+      color: var(--text);
+      font-size: 0.93rem;
+      outline: none;
+    }
+
+    select:focus, input:focus, textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .total-bar {
+      background: rgba(34, 211, 238, 0.1);
+      border: 1px dashed var(--cyan);
+      border-radius: 10px;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0;
+    }
+
+    .total-bar strong {
+      font-size: 1.25rem;
+      color: var(--gold);
+    }
+
+    .action-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-action {
+      flex: 1;
+      min-width: 180px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: none;
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .btn-copy {
+      background: linear-gradient(90deg, #f59e0b, #ef4444);
+      color: #fff;
+    }
+
+    .btn-zalo {
+      background: #0068ff;
+      color: #fff;
+    }
+
+    #statusMsg {
+      text-align: center;
+      color: var(--green);
+      font-size: 0.88rem;
+      margin-top: 10px;
+      min-height: 20px;
+      font-weight: 600;
+    }
+
+    .notice {
+      background: rgba(251, 191, 36, 0.08);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: #e2e8f0;
+      margin-top: 18px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px 0;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="marquee-bar">
+    <div class="marquee-text">
+      🔥 SIÊU GIẢM GIÁ ĐỒNG GIÁ 20K 🔥 • COMBO FULL (LV 1-2800 + CDK) CHỈ 35K • THANH TOÁN THẺ CÀO +5K/ĐƠN • CÀY TAY AN TOÀN - BẢO MẬT ACC 100% • NHẬN ĐƠN 24/7!
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="logo">⚡ SHOP <span>BLOX FRUITS</span></div>
+      <a href="#dat-don" class="nav-btn">ĐẶT ĐƠN NGAY</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <section class="hero">
+      <div class="hero-badge">🔥 Đang giảm giá sập sàn</div>
+      <h1>Cày Thuê Blox Fruits</h1>
+      <p>Giao diện đặt đơn siêu nhanh kiểu các shop idol TikTok & YouTube. Giá học sinh, cày gọn gàng, hỗ trợ nhiệt tình từ Sea 1 đến Sea 3.</p>
+      <div class="stats">
+        <div class="stat-box">
+          <strong>20K</strong>
+          <span>Đồng giá dịch vụ</span>
+        </div>
+        <div class="stat-box">
+          <strong>35K</strong>
+          <span>Combo Full siêu hời</span>
+        </div>
+        <div class="stat-box">
+          <strong>24/7</strong>
+          <span>Hỗ trợ nhận đơn</span>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title">⚔️ Dịch Vụ Cày Thuê Nổi Bật</h2>
+    <div class="grid">
+      <div class="service-card">
+        <div>
+          <div class="icon-box">📈</div>
+          <h3>1. Cày Level (1 → 2800)</h3>
+          <p class="service-desc">Kéo level nhanh gọn, nhận cả acc mới từ Sea 1 lên Max.</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price-tag">20.000đ</span>
+            <span class="price-note">GIÁ RẺ</span>
+          </div>
+          <button class="order-btn" onclick="selectService('lv')">Chọn Gói Này</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div>
+          <div class="icon-box">🗡️</div>
+          <h3>2. Lấy CDK (Song Kiếm Oden)</h3>
+          <p class="service-desc">Áp dụng cho acc đã có sẵn Yama & Tushita (350 Mastery).</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price-tag">20.000đ</span>
+            <span class="price-note">NHANH GỌN</span>
+          </div>
+          <button class="order-btn" onclick="selectService('cdk')">Chọn Gói Này</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div>
+          <div class="icon-box">👊</div>
+          <h3>3. Lấy Godhuman (Võ Thần)</h3>
+          <p class="service-desc">Đủ Mastery + NL hoặc farm thêm nguyên liệu đều đồng giá.</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price-tag">20.000đ</span>
+            <span class="price-note">Lẻ 400 Mas: 10K</span>
+          </div>
+          <button class="order-btn" onclick="selectService('god')">Chọn Gói Này</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div>
+          <div class="icon-box">🎸</div>
+          <h3>4. Đàn Guitar Linh Hồn</h3>
+          <p class="service-desc">Hỗ trợ làm trọn gói lấy Soul Guitar xịn xò.</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price-tag">20.000đ</span>
+            <span class="price-note">UY TÍN</span>
+          </div>
+          <button class="order-btn" onclick="selectService('guitar')">Chọn Gói Này</button>
+        </div>
+      </div>
+
+      <div class="service-card hot">
+        <div class="ribbon">HOT DEAL</div>
+        <div>
+          <div class="icon-box">👑</div>
+          <h3>5. Combo Full (Lv 1-2800 + CDK)</h3>
+          <p class="service-desc">Gói tiết kiệm nhất cho anh em mới chơi hoặc muốn lên đời nhanh.</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price-tag">35.000đ</span>
+            <span class="price-note">SIÊU HỜI</span>
+          </div>
+          <button class="order-btn" onclick="selectService('combo')">Chốt Combo Ngay</button>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title" id="dat-don">📝 Tạo Đơn Cày Thuê</h2>
+    <div class="checkout-box">
+      <div class="form-grid">
+        <div>
+          <label for="service">Gói dịch vụ:</label>
+          <select id="service" onchange="updateTotal()">
+            <option value="lv" data-name="Cày Level (Lv 1 lên 2800)" data-price="20000">1. Cày Level (1 - 2800) — 20K</option>
+            <option value="cdk" data-name="Lấy CDK (Đã có Yama & Tushita 350 Mas)" data-price="20000">2. Lấy CDK (Song Kiếm Oden) — 20K</option>
+            <option value="god" data-name="Lấy Godhuman (Đủ Mastery + NL)" data-price="20000">3. Lấy Godhuman (Đủ Mastery + NL) — 20K</option>
+            <option value="god_nl" data-name="Lấy Godhuman (Farm thêm NL)" data-price="20000">3. Lấy Godhuman (Farm thêm NL) — 20K</option>
+            <option value="mas" data-name="Cày lẻ 400 Mastery / 1 võ" data-price="10000">3. Cày lẻ 400 Mastery / 1 võ — 10K</option>
+            <option value="guitar" data-name="Lấy Đàn Guitar Linh Hồn (Soul Guitar)" data-price="20000">4. Lấy Soul Guitar — 20K</option>
+            <option value="combo" data-name="Combo Full (Lv 1 - 2800 + CDK)" data-price="35000">5. Combo Full (1-2800 + CDK) — 35K</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="payment">Hình thức thanh toán:</label>
+          <select id="payment" onchange="updateTotal()">
+            <option value="Chuyển khoản / Ví điện tử" data-fee="0">Chuyển khoản / Ví điện tử (Giá gốc)</option>
+            <option value="Thẻ cào" data-fee="5000">Thẻ cào (+5K phụ phí)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-grid">
+        <div>
+          <label for="robloxName">Tên nhân vật Roblox:</label>
+          <input type="text" id="robloxName" placeholder="Nhập tên acc Roblox của bạn..." />
+        </div>
+        <div>
+          <label for="note">Ghi chú thêm:</label>
+          <input type="text" id="note" placeholder="Ví dụ: Đang ở Sea 2, cần gấp..." />
+        </div>
+      </div>
+
+      <div class="total-bar">
+        <span>Tổng thanh toán tạm tính:</span>
+        <strong id="totalText">20.000đ</strong>
+      </div>
+
+      <div class="action-row">
+        <button class="btn-action btn-copy" onclick="copyOrder()">📋 Copy Đơn Gửi Shop</button>
+        <!-- Đổi số Zalo hoặc link Facebook/TikTok của bạn ở đây -->
+        <a class="btn-action btn-zalo" href="https://zalo.me/0900000000" target="_blank" rel="noopener">💬 Nhắn Zalo Chốt Đơn</a>
+      </div>
+      <div id="statusMsg"></div>
+
+      <div class="notice">
+        <strong>Lưu ý nhỏ:</strong> Khách thanh toán qua chuyển khoản / ví điện tử đúng giá niêm yết. Thanh toán bằng <strong>thẻ cào +5K mỗi đơn</strong>. Không điền mật khẩu trực tiếp lên web — chỉ copy đơn và gửi qua Zalo/tin nhắn riêng cho shop!
+      </div>
+    </div>
+
+    <footer>
+      © 2026 Shop Cày Thuê Blox Fruits — Đổi số Zalo trong file code trước khi đăng lên mạng nhé.
+    </footer>
+  </div>
+
+  <script>
+    function selectService(val) {
+      document.getElementById('service').value = val;
+      updateTotal();
+      document.getElementById('dat-don').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function updateTotal() {
+      const sel = document.getElementById('service');
+      const pay = document.getElementById('payment');
+      const price = Number(sel.options[sel.selectedIndex].dataset.price);
+      const fee = Number(pay.options[pay.selectedIndex].dataset.fee);
+      const total = price + fee;
+      document.getElementById('totalText').textContent = total.toLocaleString('vi-VN') + 'đ';
+    }
+
+    function copyOrder() {
+      const sel = document.getElementById('service');
+      const serviceName = sel.options[sel.selectedIndex].dataset.name;
+      const payment = document.getElementById('payment').value;
+      const total = document.getElementById('totalText').textContent;
+      const robloxName = document.getElementById('robloxName').value.trim() || 'Chưa nhập';
+      const note = document.getElementById('note').value.trim() || 'Không có';
+
+      const msg =
+        `ĐƠN CÀY THUÊ BLOX FRUITS\n` +
+        `- Gói: ${serviceName}\n` +
+        `- Tên Roblox: ${robloxName}\n` +
+        `- Thanh toán: ${payment}\n` +
+        `- Tổng tiền: ${total}\n` +
+        `- Ghi chú: ${note}`;
+
+      navigator.clipboard.writeText(msg).then(() => {
+        document.getElementById('statusMsg').textContent =
+          '✅ Đã copy đơn! Giờ bạn bấm "Nhắn Zalo Chốt Đơn" rồi dán gửi shop nhé.';
+      }).catch(() => {
+        document.getElementById('statusMsg').textContent =
+          'Bạn hãy chụp màn hình đơn này rồi gửi Zalo cho shop nhé!';
+      });
+    }
+  </script>
+</body>
+  </html>
+  
